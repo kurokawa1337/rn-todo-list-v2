@@ -1,0 +1,16 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "text": "Налаштувати Tab Navigation в Expo Router",
+      "completed": true,
+      "createdAt": 1734200000000
+    },
+    {
+      "id": "2",
+      "text": "Підключити AsyncStorage для збереження теми",
+      "completed": false,
+      "createdAt": 1734203600000
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "TodoApp",
+    "slug": "rn-todo-list",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "scheme": "rntodolist",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f5f7fb"
+      }
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
